@@ -1,0 +1,4 @@
+interface:
+  display_name: "知乎回答思考教练"
+  short_description: "通过连续追问提炼个人判断，并生成有锋芒的知乎回答。"
+  default_prompt: "Use $zhihu-answer-thinking-coach to think through a Zhihu question before drafting the final answer."
